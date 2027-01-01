@@ -8,16 +8,16 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/e-kotov/gtfsrt2static/blob/v0.8.3/DESCRIPTION)
+[`DESCRIPTION`](https://github.com/e-kotov/gtfsrt2static/blob/main/DESCRIPTION)
 
-Kotov E (2026). *gtfsrt2static: Realized Static GTFS Snapshots from
+Kotov E (2027). *gtfsrt2static: Realized Static GTFS Snapshots from
 GTFS-Realtime and GPS-Derived Observations*. R package version 0.8.3,
 <https://e-kotov.github.io/gtfsrt2static/>.
 
     @Manual{,
       title = {gtfsrt2static: Realized Static GTFS Snapshots from GTFS-Realtime and GPS-Derived Observations},
       author = {Egor Kotov},
-      year = {2026},
+      year = {2027},
       note = {R package version 0.8.3},
       url = {https://e-kotov.github.io/gtfsrt2static/},
     }
